@@ -114,7 +114,7 @@ HTML_PAGE = """
 
         <!-- CONTENEDOR PRINCIPAL -->
         <div class="container">
-            <h1>Datos de Acciones</h1>
+            <h1>Consultor de Acciones</h1>
             
             <div class="search-box">
                 <input type="text" id="tickerInput" placeholder="Ej. AAPL, TSLA, MSFT" onkeypress="if(event.key === 'Enter') searchStock()">
